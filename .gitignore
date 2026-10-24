@@ -1,0 +1,13 @@
+# Generated portable packages and launcher
+/dist/
+/Tweak4Windows.exe
+
+# Local working files
+*.log
+*.tmp
+*.user
+/.vs/
+/state.json
+/Quarantine/
+/StartupBackups/
+/preview.png
