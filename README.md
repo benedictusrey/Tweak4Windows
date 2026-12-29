@@ -2,6 +2,8 @@
 
 ![Tweak4Windows: a portable Windows toolkit with Dashboard, Specs, Cleanup, Uninstall, Startup, Tweaks, and Tools](assets/banner/Tweak4Windows_Hero.png)
 
+[![Latest release](https://img.shields.io/github/v/release/benedictusrey/Tweak4Windows?style=flat-square&label=Release&color=0078d4)](https://github.com/benedictusrey/Tweak4Windows/releases/latest) [![Windows 10 and 11](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-2b3140?style=flat-square)](#get-started) [![License](https://img.shields.io/github/license/benedictusrey/Tweak4Windows?style=flat-square&label=License&color=2b3140)](LICENSE) [![Sponsor on Buy Me a Coffee](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-2b3140?style=flat-square&logo=githubsponsors&logoColor=ea4aaa)](https://buymeacoffee.com/benedictusrey)
+
 **Understand your PC, adjust Windows, and review maintenance tasks in one portable app.**
 
 Tweak4Windows brings 41 reversible settings, system monitoring, hardware information, and everyday maintenance tools to Windows 10 and 11. It runs locally using Windows PowerShell and WPF, with readable source code and no installer, telemetry, or background service.
